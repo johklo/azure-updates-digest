@@ -34935,5 +34935,136 @@
       "Microsoft는 언어 버전 업데이트, 종속성 관리, 배포 슬롯 사용을 통한 다운타임 최소화에 관한 자세한 가이드를 제공합니다."
     ],
     "translated_at": "2026-11-26T04:46:41.022875+00:00"
+  },
+  "582185": {
+    "summary": "Azure Database for PostgreSQL now offers PITR Immutability in public preview, preventing deletion or modification of point-in-time recovery backups during the retention period to enhance data protection and ensure backup availability.",
+    "key_points": [
+      "PITR Immutability prevents deletion or modification of backups during the configured retention period, enhancing data protection.",
+      "Available in public preview for Azure Database for PostgreSQL flexible server.",
+      "Ensures backups remain available when needed, supporting reliable disaster recovery and compliance requirements.",
+      "Builds on existing backup redundancy options that provide high durability and availability across zones and regions."
+    ],
+    "doc_url": "https://learn.microsoft.com/en-us/azure/postgresql/backup-restore/concepts-backup-restore",
+    "doc_title": "Backup and Restore in Azure Database for PostgreSQL Flexible Server - Azure Database for PostgreSQL",
+    "doc_read": true,
+    "links": [
+      "https://learn.microsoft.com/en-us/azure/postgresql/backup-restore/concepts-backup-restore"
+    ],
+    "source": "llm",
+    "updated_at": "2026-12-01T11:36:23.454025+00:00",
+    "title_ko": "Public Preview: PITR Immutability",
+    "summary_ko": "Azure Database for PostgreSQL에서 이제 PITR Immutability를 Public Preview로 제공하여, 보존 기간 동안 시점 복구 백업의 삭제 또는 수정을 방지함으로써 데이터 보호를 강화하고 백업 가용성을 보장합니다.",
+    "key_points_ko": [
+      "PITR Immutability는 구성된 보존 기간 동안 백업의 삭제 또는 수정을 방지하여 데이터 보호를 강화합니다.",
+      "Azure Database for PostgreSQL flexible server에서 Public Preview로 제공됩니다.",
+      "필요 시 백업이 항상 사용 가능하도록 보장하여 신뢰할 수 있는 재해 복구 및 규정 준수를 지원합니다.",
+      "존 및 리전 전반에 걸쳐 높은 내구성과 가용성을 제공하는 기존 백업 중복 옵션을 기반으로 구축되었습니다."
+    ],
+    "translated_at": "2026-12-01T11:36:43.990322+00:00"
+  },
+  "582195": {
+    "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas, enhancing disaster recovery, regional scale-out, and migration flexibility for enterprise customers.",
+    "key_points": [
+      "Supports up to four high availability (HA) geo-replicas for improved disaster recovery and regional scale-out.",
+      "HA replicas provide automatic failover with minimal downtime and share the same compute billing as the primary replica without additional storage costs.",
+      "Replicas can be managed via Azure PowerShell, CLI, portal, and REST API without affecting active connections on the primary database.",
+      "Enables enhanced migration scenarios and read scale-out capabilities, improving availability and workload distribution."
+    ],
+    "doc_url": "https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tier-hyperscale-replicas?view=azuresql#geo-replica",
+    "doc_title": "Hyperscale secondary replicas - Azure SQL Database",
+    "doc_read": true,
+    "links": [
+      "https://aka.ms/hsmultiplegeoreplicas"
+    ],
+    "source": "llm",
+    "updated_at": "2026-12-01T11:36:27.233312+00:00",
+    "title_ko": "Generally Available: Hyperscale에서 최대 4개의 Geo-Replica 지원",
+    "summary_ko": "Azure SQL Database Hyperscale이 이제 최대 4개의 geo-replica를 지원하여 엔터프라이즈 고객의 재해 복구, 지역별 확장 및 마이그레이션 유연성을 향상합니다.",
+    "key_points_ko": [
+      "재해 복구 및 지역별 확장을 개선하기 위해 최대 4개의 고가용성(HA) geo-replica를 지원합니다.",
+      "HA replica는 최소한의 다운타임으로 자동 장애 조치를 제공하며, 기본 replica와 동일한 컴퓨트 청구가 적용되고 추가 스토리지 비용이 발생하지 않습니다.",
+      "replica는 Azure PowerShell, CLI, 포털 및 REST API를 통해 관리할 수 있으며, 기본 데이터베이스의 활성 연결에 영향을 주지 않습니다.",
+      "향상된 마이그레이션 시나리오와 읽기 확장 기능을 가능하게 하여 가용성과 워크로드 분산을 개선합니다."
+    ],
+    "translated_at": "2026-12-01T11:36:48.513298+00:00"
+  },
+  "582067": {
+    "summary": "Azure Database for MySQL now includes pre-upgrade validation for major version upgrades from 8.0 to 8.4 to prevent upgrade failures and reduce downtime by detecting incompatible configurations before starting the upgrade.",
+    "key_points": [
+      "Validates deprecated features like removed server parameters, mysql_native_password authentication, and unsupported cipher settings before upgrade.",
+      "Provides severity levels and recommended fixes for detected issues to help customers prepare their servers.",
+      "Helps lower failed upgrade rates and unplanned downtime, facilitating migration off MySQL 8.0 before extended support billing begins in February 2027.",
+      "Supports Burstable SKU upgrades by automatically scaling to General Purpose SKU during upgrade to ensure sufficient resources."
+    ],
+    "doc_url": "https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-upgrade",
+    "doc_title": "Major Version Upgrade - Azure Database for MySQL",
+    "doc_read": true,
+    "links": [
+      "https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-upgrade"
+    ],
+    "source": "llm",
+    "updated_at": "2026-12-01T11:36:30.660925+00:00",
+    "title_ko": "Generally Available: 8.0에서 8.4로의 주요 버전 업그레이드 검증 – Azure Database for MySQL",
+    "summary_ko": "Azure Database for MySQL은 이제 8.0에서 8.4로의 주요 버전 업그레이드 전에 업그레이드 실패를 방지하고 호환되지 않는 구성을 사전에 감지하여 다운타임을 줄일 수 있는 사전 업그레이드 검증 기능을 제공합니다.",
+    "key_points_ko": [
+      "제거된 서버 매개변수, mysql_native_password 인증, 지원되지 않는 암호 설정과 같은 사용 중단된 기능을 업그레이드 전에 검증합니다.",
+      "감지된 문제에 대해 심각도 수준과 권장 수정 사항을 제공하여 고객이 서버를 준비할 수 있도록 돕습니다.",
+      "실패한 업그레이드 비율과 예기치 않은 다운타임을 줄여 2027년 2월부터 시작되는 연장 지원 청구 전에 MySQL 8.0에서의 마이그레이션을 용이하게 합니다.",
+      "업그레이드 중에 자동으로 General Purpose SKU로 확장하여 충분한 리소스를 보장함으로써 Burstable SKU 업그레이드를 지원합니다."
+    ],
+    "translated_at": "2026-12-01T11:36:52.365426+00:00"
+  },
+  "582247": {
+    "summary": "Azure Storage now supports native IPv6 connectivity in public preview across all public Azure regions, enabling modern applications and devices to connect without translation layers.",
+    "key_points": [
+      "IPv6 endpoints can be published alongside existing IPv4 endpoints for Azure Blob, Files, Table, and Queue services using REST APIs or SDKs.",
+      "Available in all public Azure regions as a public preview with no additional cost; standard storage transaction pricing applies.",
+      "Supports native IPv6 connectivity for diverse workloads including IoT devices, mobile networks, containerized services, and enterprise IPv6 adoption strategies.",
+      "Enabling IPv6 requires subscription registration and configuration via Azure Portal, CLI, or PowerShell, with firewall and private endpoint support for secure access."
+    ],
+    "doc_url": "https://techcommunity.microsoft.com/blog/AzureStorageBlog/public-preview-connect-natively-over-ipv6-for-azure-storage/4576695",
+    "doc_title": "Public Preview: Connect natively over IPv6 for Azure Storage | Microsoft Community Hub",
+    "doc_read": true,
+    "links": [
+      "https://aka.ms/storage/ipv6blog",
+      "https://aka.ms/storage/ip"
+    ],
+    "source": "llm",
+    "updated_at": "2026-12-01T11:36:37.177970+00:00",
+    "title_ko": "Public Preview: Azure Storage의 IPv6 지원",
+    "summary_ko": "Azure Storage가 모든 공개 Azure 리전에서 네이티브 IPv6 연결을 Public Preview로 지원하여 최신 애플리케이션과 장치가 변환 계층 없이 연결할 수 있게 되었습니다.",
+    "key_points_ko": [
+      "IPv6 엔드포인트는 REST API 또는 SDK를 사용하여 Azure Blob, Files, Table, Queue 서비스의 기존 IPv4 엔드포인트와 함께 게시할 수 있습니다.",
+      "추가 비용 없이 모든 공개 Azure 리전에서 Public Preview로 제공되며, 표준 스토리지 트랜잭션 요금이 적용됩니다.",
+      "IoT 장치, 모바일 네트워크, 컨테이너화된 서비스, 엔터프라이즈 IPv6 도입 전략 등 다양한 워크로드에 네이티브 IPv6 연결을 지원합니다.",
+      "IPv6 활성화는 구독 등록과 Azure Portal, CLI 또는 PowerShell을 통한 구성이 필요하며, 방화벽 및 프라이빗 엔드포인트 지원으로 안전한 액세스를 제공합니다."
+    ],
+    "translated_at": "2026-12-01T11:36:55.725758+00:00"
+  },
+  "582307": {
+    "summary": "Azure File Sync is now available in six new regions, improving performance and compliance for hybrid file storage by enabling local caching with cloud tiering closer to customers.",
+    "key_points": [
+      "Expanded availability to Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East, and Mexico Central regions.",
+      "Provides lower latency and better performance by bringing Azure File Sync closer to organizations in these regions.",
+      "Supports local data residency requirements, aiding compliance for enterprises.",
+      "Enables seamless hybrid file server scenarios with cloud tiering, multi-site sync, disaster recovery, and centralized cloud backup."
+    ],
+    "doc_url": "https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-introduction",
+    "doc_title": "What is Azure File Sync?",
+    "doc_read": true,
+    "links": [
+      "https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-introduction"
+    ],
+    "source": "llm",
+    "updated_at": "2026-12-01T11:36:40.705805+00:00",
+    "title_ko": "Announcing: Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East 및 Mexico Central에서 Azure File Sync 제공",
+    "summary_ko": "Azure File Sync가 여섯 개의 신규 지역에서 제공되어, 고객과 더 가까운 위치에서 클라우드 티어링과 로컬 캐싱을 통해 하이브리드 파일 스토리지의 성능과 규정 준수를 향상합니다.",
+    "key_points_ko": [
+      "Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East, Mexico Central 지역으로 제공 확대.",
+      "이들 지역 내 조직에 Azure File Sync를 더 가깝게 제공하여 지연 시간 감소 및 성능 향상 제공.",
+      "로컬 데이터 거주 요건을 지원하여 기업의 규정 준수에 도움.",
+      "클라우드 티어링, 다중 사이트 동기화, 재해 복구 및 중앙 집중식 클라우드 백업을 통한 원활한 하이브리드 파일 서버 시나리오 지원."
+    ],
+    "translated_at": "2026-12-01T11:36:58.803263+00:00"
   }
 }
