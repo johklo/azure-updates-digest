@@ -35066,5 +35066,57 @@
       "클라우드 티어링, 다중 사이트 동기화, 재해 복구 및 중앙 집중식 클라우드 백업을 통한 원활한 하이브리드 파일 서버 시나리오 지원."
     ],
     "translated_at": "2026-12-01T11:36:58.803263+00:00"
+  },
+  "582395": {
+    "summary": "Azure Virtual Network routing appliance now supports shared capacity in public preview, allowing multiple appliances in the same region to share provisioned bandwidth for more efficient scaling and simplified management.",
+    "key_points": [
+      "Enables sharing of up to 200 Gbps bandwidth across multiple routing appliances within the same Azure region.",
+      "Improves bandwidth utilization and reduces unused capacity by avoiding dedicated bandwidth reservations per appliance.",
+      "Preserves independent routing appliance operation and existing traffic routing patterns.",
+      "Ideal for large-scale AI, private connectivity, and enterprise networking with variable traffic demands."
+    ],
+    "doc_url": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-routing-appliance-overview",
+    "doc_title": "Overview of Routing Appliances - Azure Virtual Network",
+    "doc_read": true,
+    "links": [
+      "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-routing-appliance-overview"
+    ],
+    "source": "llm",
+    "updated_at": "2026-12-02T18:02:42.382399+00:00",
+    "title_ko": "Public Preview: Azure Virtual Network 라우팅 어플라이언스의 공유 용량",
+    "summary_ko": "Azure Virtual Network 라우팅 어플라이언스가 Public Preview로 공유 용량을 지원하여, 동일 지역 내 여러 어플라이언스가 프로비저닝된 대역폭을 공유함으로써 보다 효율적인 확장과 간소화된 관리를 가능하게 합니다.",
+    "key_points_ko": [
+      "동일 Azure 지역 내 여러 라우팅 어플라이언스가 최대 200 Gbps 대역폭을 공유할 수 있도록 지원합니다.",
+      "어플라이언스별 전용 대역폭 예약을 피하여 대역폭 활용도를 높이고 미사용 용량을 줄입니다.",
+      "독립적인 라우팅 어플라이언스 운영과 기존 트래픽 라우팅 패턴을 유지합니다.",
+      "가변적인 트래픽 수요가 있는 대규모 AI, 프라이빗 연결, 엔터프라이즈 네트워킹에 이상적입니다."
+    ],
+    "translated_at": "2026-12-02T18:02:50.034115+00:00"
+  },
+  "582081": {
+    "summary": "Azure Database for MySQL Flexible Server is now generally available in the India South Central region, providing customers in India with local data residency, improved resilience, and managed MySQL workloads closer to users.",
+    "key_points": [
+      "Service is fully managed with high availability, automated backups, scaling, and enterprise-grade security.",
+      "Availability in India South Central enables data residency and resilience options for Indian customers.",
+      "Supports multiple compute tiers including Burstable, General Purpose, and Memory-Optimized for cost and performance optimization.",
+      "High availability options include zone-redundant configurations with automatic failover to improve uptime and data protection."
+    ],
+    "doc_url": "https://learn.microsoft.com/en-us/azure/mysql/flexible-server/overview#azure-regions",
+    "doc_title": "Azure Database for MySQL flexible server - Azure Database for MySQL",
+    "doc_read": true,
+    "links": [
+      "https://learn.microsoft.com/en-us/azure/mysql/flexible-server/overview#azure-regions"
+    ],
+    "source": "llm",
+    "updated_at": "2026-12-02T18:02:46.565801+00:00",
+    "title_ko": "Generally Available: 인도 남중부 지역의 Azure Database for MySQL Flexible Server",
+    "summary_ko": "Azure Database for MySQL Flexible Server가 인도 남중부 지역에서 Generally Available 상태로 제공되어, 인도 고객에게 로컬 데이터 거주, 향상된 복원력, 사용자와 가까운 관리형 MySQL 워크로드를 제공합니다.",
+    "key_points_ko": [
+      "서비스는 고가용성, 자동 백업, 확장, 엔터프라이즈급 보안을 갖춘 완전 관리형입니다.",
+      "인도 남중부 지역에서의 제공으로 인도 고객에게 데이터 거주 및 복원력 옵션을 지원합니다.",
+      "Burstable, General Purpose, Memory-Optimized 등 여러 컴퓨트 티어를 지원하여 비용과 성능 최적화를 가능하게 합니다.",
+      "고가용성 옵션에는 자동 장애 조치가 포함된 영역 중복 구성으로 가동 시간과 데이터 보호를 향상합니다."
+    ],
+    "translated_at": "2026-12-02T18:02:53.700004+00:00"
   }
 }
