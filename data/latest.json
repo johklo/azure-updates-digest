@@ -1,63 +1,63 @@
 {
-  "generated_at": "2026-12-02T18:02:33.532636+00:00",
-  "window_start": "2026-11-25T18:02:33.532636+00:00",
-  "window_end": "2026-12-02T18:02:33.532636+00:00",
+  "generated_at": "2026-12-03T22:00:33.253509+00:00",
+  "window_start": "2026-11-26T22:00:33.253509+00:00",
+  "window_end": "2026-12-03T22:00:33.253509+00:00",
   "window_days": 7,
   "fetched_count": 9,
   "matched_count": 9,
   "count": 2,
   "items": [
     {
-      "id": "582395",
-      "productCategories": [
-        "Networking"
-      ],
+      "id": "582734",
+      "productCategories": [],
       "tags": [
         "Features"
       ],
-      "products": [
-        "Virtual Network"
-      ],
-      "generalAvailabilityDate": null,
-      "previewAvailabilityDate": "2026-11",
-      "privatePreviewAvailabilityDate": null,
-      "title": "Public Preview: Shared capacity in Azure Virtual Network routing appliance ",
-      "description": "<p>Shared capacity\nfor Azure Virtual Network routing appliance is now available in public\npreview, enabling customers to share provisioned network bandwidth across\nmultiple routing appliances within the same Azure region. Instead of reserving\ndedicated bandwidth for each appliance, customers can configure a shared\ncapacity provider and associate multiple consumer appliances with it.&nbsp;</p><p>Shared capacity\nhelps customers scale large networking deployments more efficiently by\nimproving bandwidth utilization, reducing unused capacity reservations, and\nsimplifying regional capacity management. A single capacity provider supports\nup to 200 Gbps of shared bandwidth across multiple consumer appliances,\nenabling customers to expand connectivity across virtual networks without\nrequiring a separate bandwidth reservation for every appliance. Each consumer\noperates as an independent routing appliance, preserving existing traffic\nrouting patterns.&nbsp;</p><p>This capability\nis particularly valuable for large-scale AI infrastructure, private\nconnectivity, and enterprise networking environments where traffic demands vary\nacross workloads.&nbsp;</p><a href=\"https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-routing-appliance-overview\">Learn\nmore</a>.<br>",
-      "status": "In preview",
-      "created": "2026-12-02T17:19:07.5490462Z",
-      "modified": "2026-12-02T17:19:07.5490462Z",
-      "locale": null,
-      "availabilities": [
-        {
-          "ring": "Preview",
-          "year": 2026,
-          "month": "November"
-        }
-      ]
-    },
-    {
-      "id": "582081",
-      "productCategories": [
-        "Databases"
-      ],
-      "tags": [
-        "Feature"
-      ],
-      "products": [
-        "Azure Database for MySQL"
-      ],
-      "generalAvailabilityDate": "2026-11",
+      "products": [],
+      "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": null,
       "privatePreviewAvailabilityDate": null,
-      "title": "Generally Available: Azure Database for MySQL Flexible Server in India South Central",
-      "description": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency and resilience. The work covers regional buildout, the post-buildout setup steps, and feature sign-offs so the service's features work in the region from launch.<br><p><a href=\"https://learn.microsoft.com/en-us/azure/mysql/flexible-server/overview#azure-regions\">Learn\nmore</a>.&nbsp;&nbsp;</p>",
+      "title": "Generally Available: Configure server information exposure in Azure Application Gateway",
+      "description": "Azure Application Gateway now\nlets you disable gateway-identifying information in the Server HTTP response\nheader and default error pages.&nbsp;<p>This capability gives customers\ngreater control over the infrastructure details exposed to clients, helping\nalign Application Gateway configurations with their security requirements.&nbsp;</p><p>You can manage this setting\nthrough the Azure portal, Azure PowerShell, or REST API.&nbsp;</p><a href=\"https://learn.microsoft.com/azure/application-gateway/global-configuration\">Learn\nmore</a>.",
       "status": "Launched",
-      "created": "2026-12-01T17:26:20.3382983Z",
-      "modified": "2026-12-01T17:26:20.3382983Z",
+      "created": "2026-12-03T19:21:32.3282316Z",
+      "modified": "2026-12-03T19:21:32.3282316Z",
       "locale": null,
       "availabilities": [
         {
           "ring": "General Availability",
+          "year": 2026,
+          "month": "December"
+        }
+      ]
+    },
+    {
+      "id": "582683",
+      "productCategories": [
+        "DevOps",
+        "Management and governance"
+      ],
+      "tags": [
+        "Management",
+        "Open Source",
+        "SDK and Tools",
+        "Feature"
+      ],
+      "products": [
+        "Azure Monitor"
+      ],
+      "generalAvailabilityDate": null,
+      "previewAvailabilityDate": "2026-11",
+      "privatePreviewAvailabilityDate": null,
+      "title": "Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+      "description": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and maintaining the open-source OpenTelemetry Collector or a third-party collector. Azure Monitor pipeline provides a Microsoft-managed path from OTel instrumentation, to at-scale data collection, to analysis in Azure Monitor.<br><br>With this preview, you can:<br>1) Collect OTel logs, metrics and traces at scale through Azure Monitor pipeline and send them to Azure Monitor. Logs and traces go to OTel tables in a Log Analytics workspace, and metrics go to an Azure Monitor workspace.<br><br>2) Process OTel logs on the client side before ingestion, with schematization, filtering and aggregation.<br><br>3) Keep collecting during network interruptions, with persistent storage that holds telemetry until it can be sent.<br><br>Learn more:<br><ul data-editing-info=\"{&quot;orderedStyleType&quot;:1,&quot;unorderedStyleType&quot;:1}\"><li><a href=\"https://techcommunity.microsoft.com/blog/azureobservabilityblog/looking-for-a-managed-opentelemetry-collector-azure-monitor-pipeline-now-does-th/4576014\">Announcement blog</a></li><li><a href=\"https://learn.microsoft.com/en-us/azure/azure-monitor/data-collection/pipeline-overview\">Azure documentation</a></li></ul>",
+      "status": "In preview",
+      "created": "2026-12-03T17:00:34.3366848Z",
+      "modified": "2026-12-03T17:00:34.3366848Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "Preview",
           "year": 2026,
           "month": "November"
         }

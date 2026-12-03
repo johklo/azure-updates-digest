@@ -1,7 +1,63 @@
 {
-  "updated_at": "2026-12-02T18:02:33.532636+00:00",
-  "count": 1353,
+  "updated_at": "2026-12-03T22:00:33.253509+00:00",
+  "count": 1355,
   "items": [
+    {
+      "id": "582734",
+      "productCategories": [],
+      "tags": [
+        "Features"
+      ],
+      "products": [],
+      "generalAvailabilityDate": "2026-12",
+      "previewAvailabilityDate": null,
+      "privatePreviewAvailabilityDate": null,
+      "title": "Generally Available: Configure server information exposure in Azure Application Gateway",
+      "description": "Azure Application Gateway now\nlets you disable gateway-identifying information in the Server HTTP response\nheader and default error pages.&nbsp;<p>This capability gives customers\ngreater control over the infrastructure details exposed to clients, helping\nalign Application Gateway configurations with their security requirements.&nbsp;</p><p>You can manage this setting\nthrough the Azure portal, Azure PowerShell, or REST API.&nbsp;</p><a href=\"https://learn.microsoft.com/azure/application-gateway/global-configuration\">Learn\nmore</a>.",
+      "status": "Launched",
+      "created": "2026-12-03T19:21:32.3282316Z",
+      "modified": "2026-12-03T19:21:32.3282316Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2026,
+          "month": "December"
+        }
+      ]
+    },
+    {
+      "id": "582683",
+      "productCategories": [
+        "DevOps",
+        "Management and governance"
+      ],
+      "tags": [
+        "Management",
+        "Open Source",
+        "SDK and Tools",
+        "Feature"
+      ],
+      "products": [
+        "Azure Monitor"
+      ],
+      "generalAvailabilityDate": null,
+      "previewAvailabilityDate": "2026-11",
+      "privatePreviewAvailabilityDate": null,
+      "title": "Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+      "description": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and maintaining the open-source OpenTelemetry Collector or a third-party collector. Azure Monitor pipeline provides a Microsoft-managed path from OTel instrumentation, to at-scale data collection, to analysis in Azure Monitor.<br><br>With this preview, you can:<br>1) Collect OTel logs, metrics and traces at scale through Azure Monitor pipeline and send them to Azure Monitor. Logs and traces go to OTel tables in a Log Analytics workspace, and metrics go to an Azure Monitor workspace.<br><br>2) Process OTel logs on the client side before ingestion, with schematization, filtering and aggregation.<br><br>3) Keep collecting during network interruptions, with persistent storage that holds telemetry until it can be sent.<br><br>Learn more:<br><ul data-editing-info=\"{&quot;orderedStyleType&quot;:1,&quot;unorderedStyleType&quot;:1}\"><li><a href=\"https://techcommunity.microsoft.com/blog/azureobservabilityblog/looking-for-a-managed-opentelemetry-collector-azure-monitor-pipeline-now-does-th/4576014\">Announcement blog</a></li><li><a href=\"https://learn.microsoft.com/en-us/azure/azure-monitor/data-collection/pipeline-overview\">Azure documentation</a></li></ul>",
+      "status": "In preview",
+      "created": "2026-12-03T17:00:34.3366848Z",
+      "modified": "2026-12-03T17:00:34.3366848Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "Preview",
+          "year": 2026,
+          "month": "November"
+        }
+      ]
+    },
     {
       "id": "582395",
       "productCategories": [
