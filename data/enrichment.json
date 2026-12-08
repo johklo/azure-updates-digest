@@ -35171,5 +35171,81 @@
       "Azure Arc-enabled Kubernetes 클러스터에서 실행되며, 보안 TLS/mTLS 수집 엔드포인트와 Azure CLI 또는 ARM 템플릿을 통한 구성 가능한 데이터 수집 규칙을 지원합니다."
     ],
     "translated_at": "2026-12-03T22:00:51.015833+00:00"
+  },
+  "582748": {
+    "summary": "Azure App Service and Azure Functions now support post-quantum TLS key exchange to enhance security against future quantum threats without requiring any application changes.",
+    "key_points": [
+      "Introduces hybrid X25519MLKEM768 key exchange combining classical and post-quantum cryptography for TLS 1.3 clients.",
+      "Applies to Web Apps and Azure Functions hosted on App Service infrastructure; excludes Azure Functions on Azure Container Apps.",
+      "No changes needed from customers in application or platform configuration; no new certificates required.",
+      "Rollout availability may vary by region and front-end; clients without hybrid support continue using classical key exchange."
+    ],
+    "doc_url": "",
+    "doc_title": "",
+    "doc_read": false,
+    "links": [],
+    "source": "llm",
+    "updated_at": "2026-12-08T08:04:00.446399+00:00",
+    "title_ko": "Generally Available: Azure App Service 및 Azure Functions용 포스트 양자 TLS 키 교환",
+    "summary_ko": "Azure App Service와 Azure Functions가 포스트 양자 TLS 키 교환을 지원하여 향후 양자 위협에 대비한 보안을 강화하며, 애플리케이션 변경 없이 사용할 수 있습니다.",
+    "key_points_ko": [
+      "TLS 1.3 클라이언트를 위해 고전 암호와 포스트 양자 암호를 결합한 하이브리드 X25519MLKEM768 키 교환을 도입합니다.",
+      "App Service 인프라에서 호스팅되는 Web Apps와 Azure Functions에 적용되며, Azure Container Apps에서 실행되는 Azure Functions는 제외됩니다.",
+      "고객은 애플리케이션이나 플랫폼 구성에서 변경할 필요가 없으며, 새로운 인증서도 필요하지 않습니다.",
+      "배포 가능성은 지역 및 프런트엔드에 따라 다를 수 있으며, 하이브리드 지원이 없는 클라이언트는 계속해서 고전 키 교환을 사용합니다."
+    ],
+    "translated_at": "2026-12-08T08:04:11.549513+00:00"
+  },
+  "582502": {
+    "summary": "Azure Databricks workspaces now support submitting Databricks support cases directly via a Get support form in public preview, streamlining issue reporting and accelerating troubleshooting.",
+    "key_points": [
+      "The Get support form is available in global Azure public regions and auto-fills workspace and issue details, attaching diagnostic files for affected resources like clusters, job runs, and SQL warehouses.",
+      "This feature reduces time spent gathering logs and context by capturing relevant details upfront, enabling faster Databricks Support response and quicker workload recovery.",
+      "The form supports multi-step input including issue description, diagnostics gathering, AI-generated suggested solutions (if Genie Code enabled), and case submission with saved entries for up to 30 days.",
+      "Not available in Azure Government or Azure China; customers there must open cases via email to help@databricks.com."
+    ],
+    "doc_url": "https://learn.microsoft.com/en-us/azure/databricks/resources/submit-support-case-in-product",
+    "doc_title": "Submit a Databricks support case from your workspace - Azure Databricks",
+    "doc_read": true,
+    "links": [
+      "https://learn.microsoft.com/en-us/azure/databricks/resources/submit-support-case-in-product"
+    ],
+    "source": "llm",
+    "updated_at": "2026-12-08T08:04:04.610967+00:00",
+    "title_ko": "Public Preview: Azure Databricks 작업 공간에서 직접 Databricks 지원 사례 제출",
+    "summary_ko": "Azure Databricks 작업 공간에서 이제 Public Preview로 제공되는 Get support 양식을 통해 Databricks 지원 사례를 직접 제출할 수 있어 문제 보고가 간소화되고 문제 해결이 가속화됩니다.",
+    "key_points_ko": [
+      "Get support 양식은 글로벌 Azure 공용 리전에서 제공되며 작업 공간 및 문제 세부 정보를 자동으로 채우고 클러스터, 작업 실행, SQL 웨어하우스와 같은 영향을 받는 리소스의 진단 파일을 첨부합니다.",
+      "이 기능은 관련 세부 정보를 사전에 캡처하여 로그 및 컨텍스트 수집에 소요되는 시간을 줄이고 Databricks 지원의 신속한 대응과 작업 부하 복구를 가능하게 합니다.",
+      "양식은 문제 설명, 진단 수집, AI 생성 제안 솔루션(Genie Code 활성화 시), 사례 제출 등 다단계 입력을 지원하며 최대 30일간 저장된 항목을 유지합니다.",
+      "Azure Government 또는 Azure China에서는 제공되지 않으며, 해당 고객은 help@databricks.com으로 이메일을 통해 사례를 열어야 합니다."
+    ],
+    "translated_at": "2026-12-08T08:04:15.578874+00:00"
+  },
+  "578291": {
+    "summary": "Azure HorizonDB now supports native Terraform integration via the Azure Provider, enabling infrastructure-as-code management for HorizonDB resources.",
+    "key_points": [
+      "Provision and manage Azure HorizonDB resources using HashiCorp Configuration Language (HCL) with Terraform.",
+      "Supports create, read, update, delete (CRUD) operations and importing existing HorizonDB resources into Terraform state.",
+      "Enables integration of HorizonDB deployments into reusable Terraform modules and automated CI/CD pipelines.",
+      "Provides a documented, standardized Terraform experience for HorizonDB resource management, improving automation and consistency."
+    ],
+    "doc_url": "https://aka.ms/horizondb-terraform",
+    "doc_title": "",
+    "doc_read": false,
+    "links": [
+      "https://aka.ms/horizondb-terraform"
+    ],
+    "source": "llm",
+    "updated_at": "2026-12-08T08:04:07.619910+00:00",
+    "title_ko": "Generally Available: Azure HorizonDB용 Terraform 지원",
+    "summary_ko": "Azure HorizonDB가 이제 Azure Provider를 통한 네이티브 Terraform 통합을 지원하여 HorizonDB 리소스에 대한 인프라스트럭처 코드 관리가 가능해졌습니다.",
+    "key_points_ko": [
+      "Terraform의 HashiCorp Configuration Language(HCL)를 사용하여 Azure HorizonDB 리소스를 프로비저닝하고 관리할 수 있습니다.",
+      "생성, 조회, 업데이트, 삭제(CRUD) 작업과 기존 HorizonDB 리소스를 Terraform 상태로 가져오는 것을 지원합니다.",
+      "HorizonDB 배포를 재사용 가능한 Terraform 모듈과 자동화된 CI/CD 파이프라인에 통합할 수 있습니다.",
+      "문서화되고 표준화된 Terraform 경험을 제공하여 HorizonDB 리소스 관리의 자동화와 일관성을 향상합니다."
+    ],
+    "translated_at": "2026-12-08T08:04:18.963360+00:00"
   }
 }
