@@ -35247,5 +35247,29 @@
       "문서화되고 표준화된 Terraform 경험을 제공하여 HorizonDB 리소스 관리의 자동화와 일관성을 향상합니다."
     ],
     "translated_at": "2026-12-08T08:04:18.963360+00:00"
+  },
+  "582662": {
+    "summary": "Microsoft Azure is now generally available in the new Taiwan North cloud region, enabling local customers to leverage secure, low-latency cloud infrastructure and advanced AI services.",
+    "key_points": [
+      "New Azure cloud region launched in Taiwan North to support local digital transformation and AI innovation.",
+      "Provides local data residency to meet compliance and regulatory requirements for Taiwanese customers.",
+      "Offers low latency access to Azure services, improving performance for local applications.",
+      "Enables access to advanced cloud and AI capabilities within Taiwan, enhancing customer experience and innovation potential."
+    ],
+    "doc_url": "",
+    "doc_title": "",
+    "doc_read": false,
+    "links": [],
+    "source": "llm",
+    "updated_at": "2026-12-09T07:32:18.671794+00:00",
+    "title_ko": "Generally Available: Microsoft Azure, 대만 신규 클라우드 리전에서 이용 가능",
+    "summary_ko": "Microsoft Azure가 대만 북부 신규 클라우드 리전에서 Generally Available 상태로 제공되어, 현지 고객들이 안전하고 지연 시간이 짧은 클라우드 인프라와 첨단 AI 서비스를 활용할 수 있게 되었습니다.",
+    "key_points_ko": [
+      "대만 북부에 신규 Azure 클라우드 리전이 개설되어 현지 디지털 전환 및 AI 혁신을 지원합니다.",
+      "대만 고객의 컴플라이언스 및 규제 요구사항을 충족하는 현지 데이터 거주를 제공합니다.",
+      "Azure 서비스에 대한 낮은 지연 시간 접근을 제공하여 현지 애플리케이션의 성능을 향상합니다.",
+      "대만 내에서 첨단 클라우드 및 AI 기능에 접근할 수 있어 고객 경험과 혁신 잠재력을 강화합니다."
+    ],
+    "translated_at": "2026-12-09T07:32:22.639980+00:00"
   }
 }

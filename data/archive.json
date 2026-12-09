@@ -1,7 +1,32 @@
 {
-  "updated_at": "2026-12-08T08:03:45.952137+00:00",
-  "count": 1358,
+  "updated_at": "2026-12-09T07:32:10.547352+00:00",
+  "count": 1359,
   "items": [
+    {
+      "id": "582662",
+      "productCategories": [],
+      "tags": [
+        "Regions & Datacenters",
+        "Feature"
+      ],
+      "products": [],
+      "generalAvailabilityDate": "2026-12",
+      "previewAvailabilityDate": null,
+      "privatePreviewAvailabilityDate": null,
+      "title": "Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
+      "description": "<br>Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latency, an access to advanced cloud and AI services.&nbsp;&nbsp;",
+      "status": "Launched",
+      "created": "2026-12-08T18:30:10.6938782Z",
+      "modified": "2026-12-08T18:30:10.6938782Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2026,
+          "month": "December"
+        }
+      ]
+    },
     {
       "id": "582748",
       "productCategories": [
