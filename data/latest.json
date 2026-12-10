@@ -1,32 +1,36 @@
 {
-  "generated_at": "2026-12-09T07:32:10.547352+00:00",
-  "window_start": "2026-12-02T07:32:10.547352+00:00",
-  "window_end": "2026-12-09T07:32:10.547352+00:00",
+  "generated_at": "2026-12-10T11:08:45.423442+00:00",
+  "window_start": "2026-12-03T11:08:45.423442+00:00",
+  "window_end": "2026-12-10T11:08:45.423442+00:00",
   "window_days": 7,
   "fetched_count": 7,
   "matched_count": 7,
   "count": 1,
   "items": [
     {
-      "id": "582662",
-      "productCategories": [],
+      "id": "582477",
+      "productCategories": [
+        "Databases",
+        "Hybrid + multicloud"
+      ],
       "tags": [
-        "Regions & Datacenters",
         "Feature"
       ],
-      "products": [],
-      "generalAvailabilityDate": "2026-12",
-      "previewAvailabilityDate": null,
+      "products": [
+        "Azure Database for PostgreSQL"
+      ],
+      "generalAvailabilityDate": null,
+      "previewAvailabilityDate": "2026-12",
       "privatePreviewAvailabilityDate": null,
-      "title": "Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
-      "description": "<br>Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latency, an access to advanced cloud and AI services.&nbsp;&nbsp;",
-      "status": "Launched",
-      "created": "2026-12-08T18:30:10.6938782Z",
-      "modified": "2026-12-08T18:30:10.6938782Z",
+      "title": "Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
+      "description": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with embeddings, run fast vector searches, and build graph-powered applications - all within PostgreSQL.<br><br><a href=\"https://learn.microsoft.com/azure/postgresql/extensions/concepts-extensions-by-engine?pivots=postgresql-19\">Learn\nmore</a>.<br>",
+      "status": "In preview",
+      "created": "2026-12-09T18:13:23.6917829Z",
+      "modified": "2026-12-09T18:13:23.6917829Z",
       "locale": null,
       "availabilities": [
         {
-          "ring": "General Availability",
+          "ring": "Preview",
           "year": 2026,
           "month": "December"
         }

@@ -35271,5 +35271,31 @@
       "대만 내에서 첨단 클라우드 및 AI 기능에 접근할 수 있어 고객 경험과 혁신 잠재력을 강화합니다."
     ],
     "translated_at": "2026-12-09T07:32:22.639980+00:00"
+  },
+  "582477": {
+    "summary": "Azure Database for PostgreSQL Flexible Server now supports PostgreSQL 19 with AI extensions, enabling advanced AI and graph capabilities directly within the database.",
+    "key_points": [
+      "Supports PostgreSQL 19 on Azure Database for PostgreSQL Flexible Server.",
+      "Includes AI extensions: azure_ai, pg_diskann, Apache AGE, and pgvector.",
+      "Enables connection to AI models, embedding generation, fast vector searches, and graph-powered applications.",
+      "Enhances AI and graph data processing capabilities natively within PostgreSQL for enterprise applications."
+    ],
+    "doc_url": "https://learn.microsoft.com/en-us/azure/postgresql/extensions/concepts-extensions-by-engine?pivots=postgresql-19",
+    "doc_title": "List of the PostgreSQL Extensions and Modules for an Azure Database for PostgreSQL Flexible Server - Azure Database for PostgreSQL",
+    "doc_read": true,
+    "links": [
+      "https://learn.microsoft.com/azure/postgresql/extensions/concepts-extensions-by-engine?pivots=postgresql-19"
+    ],
+    "source": "llm",
+    "updated_at": "2026-12-10T11:08:56.654654+00:00",
+    "title_ko": "Public Preview: Azure Database for PostgreSQL의 AI 확장 스택에 대한 PostgreSQL 19 지원",
+    "summary_ko": "Azure Database for PostgreSQL Flexible Server가 이제 AI 확장을 포함한 PostgreSQL 19를 지원하여 데이터베이스 내에서 고급 AI 및 그래프 기능을 직접 사용할 수 있습니다.",
+    "key_points_ko": [
+      "Azure Database for PostgreSQL Flexible Server에서 PostgreSQL 19를 지원합니다.",
+      "AI 확장 기능으로 azure_ai, pg_diskann, Apache AGE, pgvector를 포함합니다.",
+      "AI 모델 연결, 임베딩 생성, 빠른 벡터 검색 및 그래프 기반 애플리케이션을 가능하게 합니다.",
+      "엔터프라이즈 애플리케이션을 위해 PostgreSQL 내에서 AI 및 그래프 데이터 처리 기능을 네이티브로 향상합니다."
+    ],
+    "translated_at": "2026-12-10T11:09:00.329175+00:00"
   }
 }
