@@ -35297,5 +35297,31 @@
       "엔터프라이즈 애플리케이션을 위해 PostgreSQL 내에서 AI 및 그래프 데이터 처리 기능을 네이티브로 향상합니다."
     ],
     "translated_at": "2026-12-10T11:09:00.329175+00:00"
+  },
+  "580100": {
+    "summary": "Azure Database for PostgreSQL now supports configurable storage autogrow for Premium SSD v2, enabling automated and controlled storage expansion without downtime.",
+    "key_points": [
+      "Introduces storage autogrow capability for Premium SSD v2 with tunable growth increments based on a percentage of current allocation.",
+      "Allows setting a maximum total storage size to cap automatic growth and control costs.",
+      "Automates storage scaling to accommodate growing data volumes without manual intervention or workload interruption.",
+      "Provides finer control over storage increases compared to Premium SSD, reducing overprovisioning and optimizing resource usage."
+    ],
+    "doc_url": "https://aka.ms/AzurePGSSDv2AutoGrow",
+    "doc_title": "",
+    "doc_read": false,
+    "links": [
+      "https://aka.ms/AzurePGSSDv2AutoGrow"
+    ],
+    "source": "llm",
+    "updated_at": "2026-12-15T16:32:18.483979+00:00",
+    "title_ko": "Generally Available: Premium SSD v2용 Azure Database for PostgreSQL 스토리지 자동 확장",
+    "summary_ko": "Azure Database for PostgreSQL가 Premium SSD v2에 대해 구성 가능한 스토리지 자동 확장을 지원하여 다운타임 없이 자동화되고 제어된 스토리지 확장이 가능해졌습니다.",
+    "key_points_ko": [
+      "현재 할당량의 백분율을 기반으로 조정 가능한 증가 단위와 함께 Premium SSD v2용 스토리지 자동 확장 기능을 도입했습니다.",
+      "자동 확장의 최대 총 스토리지 크기를 설정하여 비용을 제어할 수 있습니다.",
+      "수동 개입이나 워크로드 중단 없이 증가하는 데이터 볼륨에 맞춰 스토리지 확장을 자동화합니다.",
+      "Premium SSD에 비해 스토리지 증가를 더 세밀하게 제어하여 과잉 프로비저닝을 줄이고 리소스 사용을 최적화합니다."
+    ],
+    "translated_at": "2026-12-15T16:32:25.693293+00:00"
   }
 }
