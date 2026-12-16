@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15T16:32:04.411979+00:00",
-  "window_start": "2026-12-08T16:32:04.411979+00:00",
-  "window_end": "2026-12-15T16:32:04.411979+00:00",
+  "generated_at": "2026-12-16T10:07:03.887394+00:00",
+  "window_start": "2026-12-09T10:07:03.887394+00:00",
+  "window_end": "2026-12-16T10:07:03.887394+00:00",
   "window_days": 7,
   "fetched_count": 3,
   "matched_count": 3,
   "count": 1,
   "items": [
     {
-      "id": "580100",
+      "id": "583252",
       "productCategories": [
         "Databases",
         "Hybrid + multicloud"
@@ -17,16 +17,16 @@
         "Feature"
       ],
       "products": [
-        "Azure Database for PostgreSQL"
+        "Azure SQL Database"
       ],
       "generalAvailabilityDate": "2026-12",
       "previewAvailabilityDate": null,
       "privatePreviewAvailabilityDate": null,
-      "title": "Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
-      "description": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automatic increase, Premium SSD v2 lets you tune the percentage of currently allocated storage added during each growth event. This finer control helps you match capacity increases to your workload while reducing unnecessary overprovisioning<br><br>You can also define a maximum total storage size, giving you a clear upper limit on automatic capacity growth and greater control over storage spending. For example, you can configure storage to grow in 20% incrementally increasing up to a defined maximum of 4 TiB. Together, these settings let you automate storage expansion while keeping both individual increases and overall capacity within your defined limits.<br>\n\n<p><a href=\"https://aka.ms/AzurePGSSDv2AutoGrow\">Learn more</a>.&nbsp;&nbsp;</p>",
+      "title": "Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
+      "description": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.<br><br><a href=\"https://aka.ms/azmonitormetricsforsqldb\">Learn\nmore</a>.<br>",
       "status": "Launched",
-      "created": "2026-12-14T18:39:50.1564149Z",
-      "modified": "2026-12-14T18:39:50.1564149Z",
+      "created": "2026-12-15T19:03:39.8384388Z",
+      "modified": "2026-12-15T19:03:39.8384388Z",
       "locale": null,
       "availabilities": [
         {

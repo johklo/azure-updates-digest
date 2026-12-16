@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-15T16:32:04.411979+00:00",
-  "count": 1361,
+  "updated_at": "2026-12-16T10:07:03.887394+00:00",
+  "count": 1362,
   "items": [
+    {
+      "id": "583252",
+      "productCategories": [
+        "Databases",
+        "Hybrid + multicloud"
+      ],
+      "tags": [
+        "Feature"
+      ],
+      "products": [
+        "Azure SQL Database"
+      ],
+      "generalAvailabilityDate": "2026-12",
+      "previewAvailabilityDate": null,
+      "privatePreviewAvailabilityDate": null,
+      "title": "Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
+      "description": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.<br><br><a href=\"https://aka.ms/azmonitormetricsforsqldb\">Learn\nmore</a>.<br>",
+      "status": "Launched",
+      "created": "2026-12-15T19:03:39.8384388Z",
+      "modified": "2026-12-15T19:03:39.8384388Z",
+      "locale": null,
+      "availabilities": [
+        {
+          "ring": "General Availability",
+          "year": 2026,
+          "month": "December"
+        }
+      ]
+    },
     {
       "id": "580100",
       "productCategories": [

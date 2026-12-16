@@ -35323,5 +35323,31 @@
       "Premium SSD에 비해 스토리지 증가를 더 세밀하게 제어하여 과잉 프로비저닝을 줄이고 리소스 사용을 최적화합니다."
     ],
     "translated_at": "2026-12-15T16:32:25.693293+00:00"
+  },
+  "583252": {
+    "summary": "Azure SQL Database now generally supports measuring synchronization lag for geo replicas using the replication_lag_seconds metric in Azure Monitor, enabling better monitoring of replication latency.",
+    "key_points": [
+      "Introduces replication_lag_seconds metric to measure time lag between primary and secondary geo replicas.",
+      "Metric is available in Azure Monitor and can be viewed directly in the Azure portal.",
+      "Helps customers monitor and troubleshoot geo-replication latency for improved database reliability.",
+      "Metric supports standard Azure Monitor features like aggregation, time grains, and export to logs."
+    ],
+    "doc_url": "https://learn.microsoft.com/en-us/azure/azure-sql/database/monitoring-sql-database-azure-monitor-reference?view=azuresql",
+    "doc_title": "Monitoring data reference for Azure SQL Database - Azure SQL Database",
+    "doc_read": true,
+    "links": [
+      "https://aka.ms/azmonitormetricsforsqldb"
+    ],
+    "source": "llm",
+    "updated_at": "2026-12-16T10:07:14.347999+00:00",
+    "title_ko": "Generally Available: Azure Portal에서 Azure SQL Database 지리 복제본 동기화 지연 시간 측정 기능",
+    "summary_ko": "Azure SQL Database가 이제 replication_lag_seconds 메트릭을 통해 Azure Monitor에서 지리 복제본의 동기화 지연 시간을 측정하는 기능을 Generally Available 상태로 지원하여 복제 지연 모니터링을 개선합니다.",
+    "key_points_ko": [
+      "기본 및 보조 지리 복제본 간 시간 지연을 측정하는 replication_lag_seconds 메트릭을 도입했습니다.",
+      "이 메트릭은 Azure Monitor에서 제공되며 Azure Portal에서 직접 확인할 수 있습니다.",
+      "고객이 지리 복제 지연 시간을 모니터링하고 문제를 해결하여 데이터베이스 신뢰성을 향상하는 데 도움을 줍니다.",
+      "메트릭은 집계, 시간 단위, 로그 내보내기 등 표준 Azure Monitor 기능을 지원합니다."
+    ],
+    "translated_at": "2026-12-16T10:07:18.779768+00:00"
   }
 }
